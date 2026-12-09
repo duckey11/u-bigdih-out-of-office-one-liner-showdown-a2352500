@@ -6,7 +6,7 @@ Deterministic, stdlib only, no network, no clock, no randomness.
 
 import os
 
-LINE = "I'm away until Tuesday, my inbox is growing faster than my houseplants, I'll reply with fresh eyes and snacks."
+LINE = "I'm away until Tuesday, my inbox is growing faster than my houseplants, I'll reply with fresh eyes and coffee."
 
 
 def main():
